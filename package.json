@@ -1,0 +1,43 @@
+{
+  "name": "paseo-plugin-proof",
+  "version": "1.0.0",
+  "description": "A near-monochrome theme of warm greys with one accent, in light, dark, and a variant that follows the device.",
+  "keywords": [
+    "paseo",
+    "paseo-plugin",
+    "theme"
+  ],
+  "license": "MIT",
+  "author": "Maximilien Gilet",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/maximilienGilet/paseo-plugin-proof.git"
+  },
+  "files": [
+    "paseo-plugin.json",
+    "OVERVIEW.md",
+    "OVERVIEW.*.md",
+    "index.client.ts",
+    "index.client.tsx",
+    "index.server.ts",
+    "index.server.tsx",
+    "client/",
+    "server/",
+    "shared/",
+    "assets/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@getpaseo/plugin": "^0.20.2",
+    "@tanstack/react-query": "^5.90.11",
+    "@types/react": "~19.2.0",
+    "react": "19.1.0",
+    "react-native": "0.81.5",
+    "typescript": "^5.9.3",
+    "zod": "^4.4.3"
+  }
+}

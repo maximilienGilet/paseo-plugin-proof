@@ -1,0 +1,14 @@
+{
+  "id": "proof",
+  "name": "Proof",
+  "description": "A near-monochrome theme of warm greys with one accent, in light, dark, and a variant that follows the device.",
+  "icon": "assets/icon.png",
+  "media": [
+    "assets/appearance-dark.png",
+    "assets/appearance-light.png",
+    "assets/accent-dark.png"
+  ],
+  "requirements": {
+    "paseo": ">=0.20.2"
+  }
+}
